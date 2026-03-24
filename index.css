@@ -1,0 +1,95 @@
+
+body {
+    font-family: "Quantico", sans-serif;
+    margin: 0px;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin: 50px auto;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #808080;
+    border-radius: 10px;
+}
+
+#header {
+    background-color: #7032ff;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 8px 8px 0 0;
+}
+
+#header h1 {
+    font-size: 24px;
+    margin: 20px auto;
+}
+
+#input-area {
+    background-color: #7032ff;
+    color: white;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    padding: 5px 15px;
+    text-align: center;
+    width: 50px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+#convert-btn {
+    background-color: #ffffff;
+    color: #616161;
+    padding: 8px 15px;
+    margin: 20px auto;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+}
+
+#results {
+    background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 0 0 8px 8px;
+}
+
+.result-section {
+    background-color: white;
+    padding: 10px 5px 15px 5px;
+    border-radius: 4px;
+    text-align: center;
+    box-shadow: 0 2px 4px #2424241a;
+}
+
+.result-section h2 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #5f4e88;
+}
+
+#length-result, #volume-result, #mass-result {
+    display : flex;
+    justify-content: space-around;
+}    
+    
+    
+#m-ft-result, #ft-m-result, #l-gal-result, #gal-l-result, #kg-lb-result, #lb-kg-result {
+    background-color: #f0f0f0;
+    width: 150px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin: 0;
+    font-size: 11px;
+    color: #2b2b2b;
+}
